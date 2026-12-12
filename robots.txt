@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://madmax714.github.io/big-homie-gaming-guides/sitemap.xml
