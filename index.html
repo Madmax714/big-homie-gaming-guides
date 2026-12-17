@@ -246,6 +246,16 @@ nav.top a.deal-link{color:#7ee8dd}
 .dubby-promo p{color:#ecd9fb}
 .dubby-promo .promo-link .code{border-color:rgba(216,180,254,.7)}
 .dubby-promo .promo-note{color:#dcc3f5}
+/* Merch store — same promo band, Big Homie red instead of teal/plum */
+nav.top a.merch-link{color:#ffb347}
+.merch-promo{background:#4a0a14}
+.merch-promo .promo-icon{border-color:rgba(255,179,71,.60)}
+.merch-promo .promo-icon svg{stroke:#ffb347}
+.merch-promo .kicker{color:#ffb347}
+.merch-promo p{color:#ffe4d6}
+.merch-promo .promo-note{color:#ffd0b8}
+.merch-items{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}
+.merch-items li{font-family:"Barlow Condensed",sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:16px;color:#fff;background:rgba(255,255,255,.10);border:1px solid rgba(255,179,71,.55);border-radius:999px;padding:6px 14px 5px}
 /* Content wheel */
 .wheel{display:flex;align-items:center;justify-content:center;gap:18px;background:var(--navy2);padding:12px 16px;border-bottom:1px solid rgba(255,255,255,.14)}
 .wheel-arrow{width:48px;height:48px;border-radius:50%;border:1.5px solid rgba(255,255,255,.4);background:rgba(255,255,255,.08);color:#fff;font-size:22px;line-height:1;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;flex:none}
@@ -661,6 +671,9 @@ button.copy{background:linear-gradient(120deg,#4a148c,#7b2ff7)}
 /* Partner bands keep their identities, tuned to the sunset */
 .surfshark-promo{background:linear-gradient(135deg,#063f3a,#1d0b3d 78%);border:1px solid rgba(46,230,214,.45)}
 .dubby-promo{background:linear-gradient(135deg,#4a0e5c,#8e1458);border:1px solid rgba(255,77,157,.55)}
+.merch-promo{background:linear-gradient(135deg,#5c0a18,#8e1458 62%,#b83a12);border:1px solid rgba(255,179,71,.60);box-shadow:0 18px 44px rgba(5,0,18,.60),0 0 30px rgba(255,46,76,.28)}
+.merch-promo .btn-surf{background:linear-gradient(92deg,#ff2e88,#ff7a1a);color:#fff;box-shadow:0 8px 24px rgba(255,46,136,.45)}
+.merch-promo .btn-surf:hover,.merch-promo .btn-surf:focus-visible{background:linear-gradient(92deg,#ff4d9d,#ff8a3d)}
 .surfshark-promo .btn-surf{background:linear-gradient(92deg,#ffb347,#ff7a1a);box-shadow:0 8px 24px rgba(255,122,26,.40)}
 .surfshark-promo .btn-surf:hover,.surfshark-promo .btn-surf:focus-visible{background:linear-gradient(92deg,#ffc06b,#ff8a3d)}
 
@@ -882,6 +895,7 @@ nav.top a.anticipated-link{color:#ffd166}footer .foot-sections a.anticipated-lin
     <a href="#top10" data-page-link="top10">Top 10 of 2026</a>
     <a href="#library">Library</a>
     <a href="#sponsors">Sponsors</a>
+    <a class="merch-link" href="https://bighomiegaming-shop.fourthwall.com" target="_blank" rel="noopener">Merch Store</a>
     <a class="deal-link" href="#surfshark">Surfshark Deal</a>
     <a class="join-link" href="#join">Mailing List</a>
   </div>
@@ -917,6 +931,28 @@ nav.top a.anticipated-link{color:#ffd166}footer .foot-sections a.anticipated-lin
 
 <!-- FRONT PAGE — lead story, then Daily News / Guides / Reviews, gaming-site style -->
 <main class="wrap front" aria-label="Straight Up Gaming front page">
+
+  <!-- MERCH STORE -->
+  <section class="surfshark-promo merch-promo" id="merch" aria-labelledby="merch-heading">
+    <div class="promo-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M8.5 4.5L3 8l2.2 3.2L7 10v9.5h10V10l1.8 1.2L21 8l-5.5-3.5a3.6 3.6 0 0 1-7 0z"/></svg>
+    </div>
+    <div>
+      <span class="kicker">Official Store &bull; Big Homie Gaming Merch</span>
+      <h2 id="merch-heading"><a href="https://bighomiegaming-shop.fourthwall.com" target="_blank" rel="noopener">Big Homie Gaming merch <span>is live</span></a></h2>
+      <p>Big Homie Gaming merch is live &mdash; hoodies, tees, mugs, posters. Rock the brand, support Straight Up Gaming, and keep the guides free. Follow, like, and share.</p>
+      <ul class="merch-items" aria-label="In the store">
+        <li>Hoodies</li>
+        <li>Tees</li>
+        <li>Mugs</li>
+        <li>Posters</li>
+      </ul>
+    </div>
+    <div class="promo-action">
+      <a class="btn btn-surf" href="https://bighomiegaming-shop.fourthwall.com" target="_blank" rel="noopener">Shop the Merch Store &rarr;</a>
+      <p class="promo-note">Follow, like, and share.</p>
+    </div>
+  </section>
 
   <!-- SURFSHARK PARTNER DEAL -->
   <section class="surfshark-promo" id="surfshark" aria-labelledby="surfshark-heading">
@@ -5748,6 +5784,7 @@ nav.top a.anticipated-link{color:#ffd166}footer .foot-sections a.anticipated-lin
       <a href="#top10" data-page-link="top10">Top 10 of 2026</a>
       <a href="#library">Library</a>
       <a href="#sponsors">Sponsors</a>
+      <a href="https://bighomiegaming-shop.fourthwall.com" target="_blank" rel="noopener">Merch Store — Hoodies, Tees, Mugs, Posters</a>
       <a href="#surfshark">Surfshark Deal — 3 Extra Months Free</a>
       <a href="#join">Mailing List</a>
     </nav>
